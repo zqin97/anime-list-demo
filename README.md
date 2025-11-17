@@ -32,7 +32,7 @@ Start the development server with HMR:
 npm run dev
 ```
 
-Your application will be available at `http://localhost:5173`.
+Your application will be available at `http://localhost:4000`.
 
 ## Building for Production
 
@@ -78,10 +78,10 @@ Make sure to deploy the output of `npm run build`
 │   └── server/    # Server-side code
 ```
 
-## Styling
+## Bonus Point
 
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.
+- Filter option to further narrow down the result list
+- Page input component to go to any page with specific page number
+- Global toast to handle error from network request
+- Skeleton loaders to hanlde loading state while fetching data
+- Responsive layout (no mobile yet)
